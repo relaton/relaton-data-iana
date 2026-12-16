@@ -1,9 +1,9 @@
 {
   "repository": "relaton/relaton-data-iana",
   "workflow": "Crawler",
-  "run_id": "49739114668",
+  "run_id": "49916890705",
   "run_attempt": "1",
-  "source_revision": "d1d32aa720c59cb767e625d6369e96f57481a9c6",
+  "source_revision": "268532aa11820c28fe3c10df48c4a8fb63e3cc31",
   "crawler": "bundle exec ruby crawler.rb",
-  "crawled_at": "2026-12-16T06:58:14Z"
+  "crawled_at": "2026-12-16T22:09:54Z"
 }
