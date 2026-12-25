@@ -1,0 +1,64 @@
+{
+  "counts": {
+    "records_seen": 1,
+    "records_enumerated": 1,
+    "records_skipped": 0,
+    "records_fetched": 0,
+    "records_unchanged": 0,
+    "records_written": 0,
+    "records_failed": 0,
+    "records_unindexed": 0,
+    "records_pruned": 0,
+    "prune_refused": 0,
+    "collisions": 0,
+    "sources_fetched": 1,
+    "files_written": 2617
+  },
+  "timings": {},
+  "upstream_errors": {},
+  "lists": {
+    "failed": [],
+    "unindexed": [],
+    "pruned": [],
+    "collisions": []
+  },
+  "lists_truncated": [],
+  "started_at": "2026-12-25T18:39:47+00:00",
+  "finished_at": "2026-12-25T18:57:25+00:00",
+  "duration_seconds": 1057.471,
+  "version": 1,
+  "dataset": "iana",
+  "repository": "relaton/relaton-data-iana",
+  "run_id": "51830453091",
+  "source_revision": "53ce7dbbfacf5ef3c4fa796745b9eba37e771e2d",
+  "options": {
+    "output": ".",
+    "limit": null,
+    "resume": false,
+    "skip_existing": false,
+    "force": false,
+    "prune": false,
+    "workers": 4,
+    "delay": 0.5,
+    "rows_file": null,
+    "since": null,
+    "index_name": null,
+    "no_index": false,
+    "dry_run": false,
+    "extra": {},
+    "positionals": []
+  },
+  "http": {
+    "requests": 0,
+    "retries": 0,
+    "throttled": 0
+  },
+  "pacing": {
+    "gap": 0.5,
+    "requests": 0,
+    "slept": 0.0,
+    "throttle_rounds": 0,
+    "throttled": 0,
+    "gave_up": false
+  }
+}

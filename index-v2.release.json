@@ -1,11 +1,11 @@
 {
   "version": 1,
   "index": "index-v2",
-  "sha256": "cf41704220992c97b99838d9739af493b91dc61d9e1ab1f701a497f495592a45",
-  "bytes": 33607,
+  "sha256": "d50816dd189a9b31c3cad28f13aa27222e19c040749d41b4e632558948e64334",
+  "bytes": 33583,
   "count": 2618,
-  "generated": "2026-10-28T04:52:29Z",
-  "source_revision": "c76b37f6a7d32fefad6f3bd773be2f347f3c9948",
-  "run_id": "40634562621",
+  "generated": "2026-12-25T18:57:24Z",
+  "source_revision": "53ce7dbbfacf5ef3c4fa796745b9eba37e771e2d",
+  "run_id": "51830453091",
   "repository": "relaton/relaton-data-iana"
 }
